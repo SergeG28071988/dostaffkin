@@ -1,0 +1,8 @@
+# Angular cache
+.angular/
+
+# Build output
+docs/
+
+# Dependencies
+node_modules/
